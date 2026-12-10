@@ -1,0 +1,19 @@
+# Action when a flagged client is detected:
+#   alert = notify staff only
+#   kick  = notify staff and kick the player
+action: alert
+
+kick-message: "&cHacked clients are not allowed on this server."
+
+# If the client brand contains any of these words (case-insensitive),
+# the player is flagged. These are EXAMPLES. Check your console logs
+# for the real brand strings players send and add them here.
+flagged-brands:
+  - wurst
+  - impact
+  - meteor
+  - aristois
+  - liquidbounce
+  - huzuni
+  - future
+  - sigma
