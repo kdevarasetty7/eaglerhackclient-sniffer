@@ -1,7 +1,7 @@
-# eaglerhackclient-sniffer
-
-A Spigot plugin that alerts staff when a player's client brand matches
-a list of known hack clients.
+## Status
+Untested. Eaglercraft brand detection depends on your proxy setup
+(EaglerXBungee / EaglercraftXServer) and may not work on all versions.
+Use at your own risk. Issues and pull requests welcome.
 
 ## Features
 - Staff alert when a flagged client joins
