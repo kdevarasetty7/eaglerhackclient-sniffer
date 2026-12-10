@@ -1,0 +1,17 @@
+name: EaglerHackClientSniffer
+main: io.github.kdevarasetty7.hackclientdetector.HackClientDetector
+version: 1.0
+author: kdevarasetty7
+description: Alerts staff when a player's client brand matches a known hack client
+commands:
+  hacks:
+    description: Hack client detector commands
+    usage: /hacks <list|check <player>|reload>
+    permission: hackdetect.use
+permissions:
+  hackdetect.use:
+    description: Receive alerts and use /hacks
+    default: op
+  hackdetect.exempt:
+    description: Never flagged or kicked
+    default: false
