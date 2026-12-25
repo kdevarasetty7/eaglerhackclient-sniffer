@@ -1,4 +1,4 @@
-## Status
+## Current status (system config on-hold)
 Untested. Eaglercraft brand detection depends on your proxy setup
 (EaglerXBungee / EaglercraftXServer) and may not work on all versions.
 Use at your own risk. Issues and pull requests welcome.
